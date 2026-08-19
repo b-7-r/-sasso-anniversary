@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sasso ❤️ | 22.08.2026</title>
+<style>
+:root{--bg:#fff7f8;--card:#ffffffdd;--text:#3b252c;--muted:#8b6972;--accent:#c85c75;--accent2:#f3c5cf}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,"Tahoma",sans-serif;background:linear-gradient(135deg,#fff7f8,#fce9ee);color:var(--text);overflow-x:hidden}
+.wrap{max-width:900px;margin:auto;padding:24px}.hero{text-align:center;padding:70px 20px 45px}
+.heart{font-size:44px;animation:pulse 1.6s infinite}.hero h1{font-size:48px;margin:10px 0}.hero .date{letter-spacing:3px;color:var(--muted)}
+.quote{font-size:22px;line-height:1.8;margin:25px auto;max-width:650px}
+.card{background:var(--card);border:1px solid #fff;border-radius:28px;padding:28px;margin:22px 0;box-shadow:0 12px 35px #a94d6618;backdrop-filter:blur(8px)}
+h2{margin-top:0;color:var(--accent)}.placeholder{border:2px dashed var(--accent2);border-radius:20px;padding:35px;text-align:center;color:var(--muted);line-height:1.8}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px}.gallery img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:16px}
+.media{width:100%;border-radius:18px;max-height:500px}.btn{display:inline-block;background:var(--accent);color:white;text-decoration:none;border:0;border-radius:999px;padding:14px 22px;cursor:pointer;font-size:16px}
+.message{font-size:19px;line-height:2.05}.footer{text-align:center;padding:45px 10px;color:var(--muted)}
+.secret{display:none;margin-top:18px}.secret.show{display:block}
+small{color:var(--muted)}
+@keyframes pulse{50%{transform:scale(1.12)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<section class="hero">
+  <div class="heart">❤️</div>
+  <h1>Sasso</h1>
+  <div class="date">22 • 08 • 2025</div>
+  <p class="quote">"من أول مرة شوفتك فيها… حاجة جوايا اتغيرت."</p>
+</section>
+
+<section class="card">
+  <h2>📸 ذكرياتنا</h2>
+  <div class="placeholder">
+    <b>هنا ضيف صوركم</b><br>
+    ضع صورك داخل مجلد <b>media</b> ثم سمِّها photo1.jpg وphoto2.jpg وهكذا.
+  </div>
+  <div class="gallery" id="gallery"></div>
+</section>
+
+<section class="card">
+  <h2>🎬 سنة كاملة في لحظات</h2>
+  <div class="placeholder" id="videoBox">
+    ضع الفيديو داخل مجلد <b>media</b> باسم <b>video.mp4</b> وسيظهر هنا تلقائيًا.
+  </div>
+  <video id="video" class="media" controls style="display:none"></video>
+</section>
+
+<section class="card">
+  <h2>🎙️ اسمعيني</h2>
+  <div class="placeholder" id="audioBox">
+    ضع التسجيل داخل مجلد <b>media</b> باسم <b>voice.mp3</b> وسيظهر هنا تلقائيًا.
+  </div>
+  <audio id="audio" class="media" controls style="display:none"></audio>
+</section>
+
+<section class="card">
+  <h2>💌 رسالة مني ليكي</h2>
+  <div class="message">
+    <p>Sasso،</p>
+    <p>أنا مش عارف أوصفلك قد إيه وجودك في حياتي فرق معايا. أكتر حاجة شدتني ليكي من البداية كانت عيونك وجمالك، بس مع الوقت اكتشفت إن أجمل حاجة فيكي مش شكلك بس… جدعنتك وقلبك والطريقة اللي كنتِ فيها صاحبة جدعة قبل أي حاجة تانية.</p>
+    <p>وأفضل حاجة فاكرها لحد دلوقتي هي أول مرة شوفتك فيها. يمكن بالنسبة ليكي كان مجرد يوم عادي، لكن بالنسبة لي كان اليوم اللي حياتي بدأت تاخد شكل مختلف.</p>
+    <p>من يوم <b>22/8/2025</b> بدأت حكاية أنا ممتن إنها حصلت. ❤️</p>
+    <p>لسه البداية… ولسه عندي ذكريات كتير نفسي أعيشها معاكي.</p>
+  </div>
+</section>
+
+<section class="card" style="text-align:center">
+  <button class="btn" onclick="document.getElementById('secret').classList.toggle('show')">لسه في حاجة أخيرة… ❤️</button>
+  <div id="secret" class="secret message">
+    <p>لو وصلتي لحد هنا، فدي آخر حاجة عايز أقولها:</p>
+    <p><b>كل سنة وإنتِ Sasso بتاعتي، وكل سنة وإحنا بنكتب فصل جديد من حكايتنا. ❤️</b></p>
+    <p>22/8/2025 → 22/8/2026</p>
+  </div>
+</section>
+
+<div class="footer">صُنعت مخصوص لـ Sasso ❤️<br><small>استبدل الملفات داخل مجلد media بالمحتوى الحقيقي.</small></div>
+</div>
+
+<script>
+const gallery=document.getElementById('gallery');
+for(let i=1;i<=30;i++){
+  const img=new Image();
+  img.src=`media/photo${i}.jpg`;
+  img.onload=()=>gallery.appendChild(img);
+}
+const video=document.getElementById('video');
+video.src='media/video.mp4';
+video.onloadeddata=()=>{video.style.display='block';document.getElementById('videoBox').style.display='none'};
+const audio=document.getElementById('audio');
+audio.src='media/voice.mp3';
+audio.onloadeddata=()=>{audio.style.display='block';document.getElementById('audioBox').style.display='none'};
+</script>
+</body>
+</html>
